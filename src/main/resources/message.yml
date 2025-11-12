@@ -1,0 +1,10 @@
+Prefix: "&7[&b玩家抽奖箱&7]"
+
+Command:
+  Usage-Command: "%Prefix% &c有效命令为 /CratesLottery <命令>"
+  No-Permission-Command: "%Prefix% &c你没有权限使用命令"
+  Succeed-Reload: "%Prefix% &a所有配置文件重载成功！"
+
+Lottery:
+  Lottery-New-Item: "&a恭喜你抽中新物品 %Prefix%%Item%"
+  Lottery-Already-Get-Item: "&f鲥 &a&l抽中重复物品 %Prefix%%Item% 已转化为 %Amount% 个&f韈"

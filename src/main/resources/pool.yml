@@ -1,0 +1,283 @@
+Pools:
+  # 自定义抽奖池ID
+  TestPool:
+    # 奖池展示名字
+    Display_Name: "测试抽奖池"
+    # 重置奖池抽数
+    Reset_Pool: 80
+    # 是否开启首抽十连必中
+    First_Ten_Lottery: true
+    # 当上面选项为true时，
+    # 必中以下设置的等级的物品
+    First_Ten_Rarity_Item:
+      - "S"
+      - "SS"
+      - "SSS"
+    # 对于不同抽数保底物品
+    Pity:
+      # 第 30 抽必出 A 级
+      30: "A"
+      # 第 30 抽必出 S 级
+      50: "S"
+      # 第 30 抽必出 SS 级
+      60: "SS"
+      # 第 30 抽必出 SSS 级
+      80: "SSS"
+    # 如果玩家重复抽到了某个等级的物品，执行特定指令
+    Repeat:
+      "SSS":
+        # 执行的指令
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          # 给予的数量
+          Number: 50
+      "SS":
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          Number: 30
+      "S":
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          Number: 20
+      "A":
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          Number: 10
+      "B":
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          Number: 5
+      "C":
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          Number: 5
+      "D":
+        - Command: "console: nye give %player_name% 紫晶 %Number%"
+          Number: 5
+          
+    Items:
+      - Item: "custom:pixelmon:rare_candy"
+        Prefix: "&f虒 神奇糖果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 160
+
+      - Item: "custom:pixelmon:m_exp_candy"
+        Prefix: "&f肸 经验糖果M"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 80
+
+      - Item: "custom:pixelmon:cooked_black_apricorn"
+        Prefix: "&f愢 熟黑球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:pixelmon:cooked_white_apricorn"
+        Prefix: "&f愢 熟白球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:pixelmon:cooked_pink_apricorn"
+        Prefix: "&f愢 熟粉球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:pixelmon:cooked_green_apricorn"
+        Prefix: "&f愢 熟绿球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:pixelmon:cooked_blue_apricorn"
+        Prefix: "&f愢 熟蓝球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:pixelmon:cooked_yellow_apricorn"
+        Prefix: "&f愢 熟黄球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:pixelmon:cooked_red_apricorn"
+        Prefix: "&f愢 熟红球果"
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "minecraft:cooked_beef"
+        Prefix: "&f磾 "
+        Command: "console: minecraft:give %player_name% %Item% %Number%"
+        Number: 1
+        Rarity: "D"
+        Chance: 160
+      
+      # Command 类型
+      - Item: "custom:Bulbasaur"
+        Prefix: "妙蛙种子 测试精灵 抽到这个凭抽奖记录找ZM要奖励"
+        Command: "console: Bulbasaur"
+        Number: 1
+        Rarity: "D"
+        Chance: 1
+
+      - Item: "custom:kit mythic %player_name%"
+        Prefix: "&f懝 随机异兽获取"
+        Command: "console: %Item%"
+        Number: 1
+        Rarity: "D"
+        Chance: 1
+
+      - Item: "custom:kit shiny %player_name%"
+        Prefix: "&f懝 闪光卡"
+        Command: "console: %Item%"
+        Number: 1
+        Rarity: "D"
+        Chance: 1
+
+      - Item: "custom:kit level %player_name%"
+        Prefix: "&f懝 满级卡"
+        Command: "console: %Item%"
+        Number: 1
+        Rarity: "D"
+        Chance: 1
+
+      - Item: "custom:kit nature %player_name%"
+        Prefix: "&f懝 性格卡"
+        Command: "console: %Item%"
+        Number: 1
+        Rarity: "D"
+        Chance: 1
+
+      - Item: "custom:permission set cosmetics.element_witch_costume_cosmetics_wind_hat"
+        Prefix: "&f懝 元素女巫风帽"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "S"
+        Chance: 2
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_wind_wings"
+        Prefix: "&f懝 元素女巫-风之翼"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "S"
+        Chance: 2
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_fire_hat"
+        Prefix: "&f懝 火焰巫师帽"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "S"
+        Chance: 2
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_fire_wings"
+        Prefix: "&f懝 元素女巫-火焰之翼"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "S"
+        Chance: 2
+
+      - Item: "custom:cosmetics.sheep_jeb_balloon"
+        Prefix: "&f懝 几把痒气球"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "S"
+        Chance: 2
+
+      - Item: "custom:cosmetics.adventure_hat"
+        Prefix: "&f阸 勇敢冒险头盔"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "A"
+        Chance: 30
+
+      - Item: "custom:cosmetics.butterfly_hat"
+        Prefix: "&f阸 蝴蝶帽"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "A"
+        Chance: 30
+
+      - Item: "custom:cosmetics.bumble_bee_hat"
+        Prefix: "&f阸 蜜蜂帽"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "A"
+        Chance: 30
+
+      - Item: "custom:cosmetics.cat_red_balloon"
+        Prefix: "&f愢 红猫气球"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "D"
+        Chance: 120
+
+      - Item: "custom:cosmetics.ero_summer_vehicles_v2_cosmetics_can_balloon"
+        Prefix: "&f懝 夏日可乐气球"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "S"
+        Chance: 2
+
+      - Item: "custom:cosmetics.ero_summer_vehicles_v2_cosmetics_car_backpack"
+        Prefix: "&f糝 夏日汽车"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SS"
+        Chance: 10
+
+      - Item: "custom:pokemonbasictool.counter.beat_player"
+        Prefix: "&f糝 玩家击败计数器"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SS"
+        Chance: 10
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_wind_hat"
+        Prefix: "&f懝 元素女巫风帽"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SSS"
+        Chance: 2
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_wind_wings"
+        Prefix: "&f懝 元素女巫-风之翼"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SSS"
+        Chance: 2
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_fire_hat"
+        Prefix: "&f懝 火焰巫师帽"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SSS"
+        Chance: 2
+
+      - Item: "custom:cosmetics.element_witch_costume_cosmetics_fire_wings"
+        Prefix: "&f懝 元素女巫-火焰之翼"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SSS"
+        Chance: 2
+
+      - Item: "custom:cosmetics.sheep_jeb_balloon"
+        Prefix: "&f懝 几把痒气球"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SSS"
+        Chance: 2
+
+      - Item: "custom:cosmetics.ero_summer_vehicles_v2_cosmetics_can_balloon"
+        Prefix: "&f懝 夏日可乐气球"
+        Command: "console: lp user %player_name% permission set %Item%"
+        Number: 1
+        Rarity: "SSS"
+        Chance: 2

@@ -1,0 +1,13 @@
+name: CratesLottery
+version: ${project.version}
+main: com.yixu.CratesLottery
+api-version: '1.21'
+
+commands:
+  CratesLottery:
+    description: "CratesLottery 插件主命令"
+    aliases: [clt]
+    default: op
+
+depend:
+  - NBTAPI
